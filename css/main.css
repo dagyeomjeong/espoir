@@ -1,0 +1,219 @@
+@charset "utf-8";
+
+body{font-family: "Barlow","Pretendard",sans-serif; font-size: 1.6rem; color: #000;}
+h2 {font-family: "Gloock",serif; text-transform:capitalize;}
+.inner{max-width: 1640px; margin: 0 auto; padding: 0 20px;}
+
+
+section{margin: 200px auto;}
+h2{font-size: 7rem; color:#ce0e2d; font-weight: 400; margin-bottom: 8rem;}
+.btn_more a {display: inline-block; width: 240px; background: #ce0e2d; padding: 10px 30px 15px 30px; text-align: center; color: #fff; font-size: 2rem;text-transform: uppercase;} 
+
+/* header */
+#header{position: absolute;width: 100%; padding: 30px 0;z-index: 2;}
+#header .inner{display: flex;align-items: center; justify-content: space-between;}
+#header .gnb{display: flex; font-size: 2rem; text-transform: uppercase;}
+#header .gnb>li>a{display: block; padding: 20px 40px;}
+
+#header .btn_ham{ display: none; cursor: pointer; }
+
+/* depth2 */
+#header .gnb>li{position: relative;}
+#header .gnb .depth2 {display: none; position: absolute;left:calc(50% - 75px); top: 50px; width: 150px; background: #000; color: #fff; padding: 20px; font-size: 1.8rem; }
+#header .gnb .depth2>li a{ display: block; padding: 3px 0;}
+#header .gnb>li:hover .depth2 {display: block;}
+#header .gnb>li .depth2 li a:hover{color: #ce0e2d;}
+
+
+
+
+/* section1 */
+.creation{margin: 0 auto;}
+.creation .banner1{position: relative; background: url(../images/banner1.jpg)no-repeat center / cover;height: 100vh;}
+.creation .banner2{position: relative; background: url(../images/banner2.jpg)no-repeat center top  / cover;height: 100vh;}
+.creation .banner3{position: relative; background: url(../images/banner3.jpg)no-repeat center / cover;height: 100vh;}
+.creation .banner_txt{position: absolute;left: 50%; bottom: 10vw;}
+.creation .banner_txt p {font-size: 2.5rem;}
+.creation .banner_txt h3{font-size: 5rem; margin: 20px 0 40px 0;text-transform: uppercase;}
+
+
+/* pagination */
+.creation .swiper-pagination {top: auto; bottom: 5vw;max-width: 1600px; left:50%; transform: translateX(-50%);height: 2px;width: calc(100% - 40px); } /* 여기서 max-width안 하면 크기 무시 됌!! */
+.creation .swiper-pagination-progressbar-fill{background: rgba(0,0,0,0.7);}
+
+
+
+@media (max-width:1500px) {
+       .creation .banner_txt{left: 55%; bottom: 10vw;}
+       .creation .banner1{position: relative; background: url(../images/banner1.jpg)no-repeat left center / cover;height: 100vh;}
+       .creation .banner2{position: relative; background: url(../images/banner2.jpg)no-repeat left center  / cover;height: 100vh;}
+       .creation .banner3{position: relative; background: url(../images/banner3.jpg)no-repeat left center  / cover;height: 100vh;}
+}
+@media (max-width:1376px) {
+       .creation .banner_txt{left: 60%; bottom: 10vw;}
+       .creation .banner_txt p {font-size: 2rem;}
+       .creation .banner_txt h3{font-size: 3.8rem; margin: 15px 0 30px 0;}
+       .creation .banner_txt .btn_more a {width: 200px; padding: 10px 25px 15px 25px; font-size: 2rem;}
+       .creation .banner1{position: relative; background: url(../images/banner1.jpg)no-repeat left center / cover;height: 100vh;}
+       .creation .banner2{position: relative; background: url(../images/banner2.jpg)no-repeat left center  / cover;height: 100vh;}
+       .creation .banner3{position: relative; background: url(../images/banner3.jpg)no-repeat left center  / cover;height: 100vh;}
+}
+
+@media (max-width:1281px) {
+       #header .gnb {display: none;}
+       #header .btn_ham{display: block; }
+       .creation .banner_txt{left: 50px; bottom: 10vw;}
+       .creation .banner_txt .btn_more a {width: 200px; padding: 10px 30px 15px 30px; font-size: 2rem;}
+       .creation .banner1{background: url(../images/banner1_mo.jpg)no-repeat  top 30% center / cover;height: 100vh;}
+       .creation .banner2{background: url(../images/banner2_mo.jpg)no-repeat top 30% center / cover;height: 100vh;}
+       .creation .banner3{background: url(../images/banner3_mo.jpg)no-repeat top 30% center / cover;height: 100vh;}
+}
+@media (max-width:734px) {
+       .creation .banner1{background: url(../images/banner1_mo.jpg)no-repeat top 20% center / cover;height: 100vh;}
+       .creation .banner2{background: url(../images/banner2_mo.jpg)no-repeat top 20% center / cover;height: 100vh;}
+       .creation .banner3{background: url(../images/banner3_mo.jpg)no-repeat top 40% center / cover;height: 100vh;}
+}
+@media (max-width:611px) {
+       .creation .banner3{background: url(../images/banner3_mo.jpg)no-repeat top 40% right 20% center / cover;height: 100vh;}
+}
+@media (max-width:554px) {
+       .creation .banner3{background: url(../images/banner3_mo.jpg)no-repeat top 40% right 0px center / cover;height: 100vh;}
+}
+
+@media (max-width:800px) {
+       #header h1 img{width: 80px;}
+       .creation .banner_txt p {font-size: 2rem;}
+       .creation .banner_txt h3{font-size: 3rem; margin: 14px 0 30px 0;}
+       .creation .banner_txt .btn_more a {width: 150px; padding: 10px 30px 15px 30px; font-size: 2rem;}
+}
+@media (max-width:500px) {
+       .creation .btn_more a {width: 130px;font-size: 1.6rem; padding: 5px 20px 5px 20px;} 
+       .creation .banner_txt{left: 30px; bottom: 15vw;}
+       .creation .banner_txt p {font-size: 1.8rem;}
+       .creation .banner_txt h3{font-size: 2.5rem; margin: 20px 0 40px 0;}
+
+}
+
+.person{text-align: center;}
+.person .person_list{ display: grid;grid-template-columns: 1fr 1fr 1fr 1fr; gap: 20px;}
+.person .person_list img {width: 100%;}
+.person .person_list li:nth-child(even) {margin-top: 50px;}
+.person h3 {font-size: 4rem; font-family:"Gloock",serif; font-weight: 400;margin: 60px 0 30px 0;}
+.person p {color: rgba(0,0,0,0.5); margin: 30px 0 30px;}
+
+@media (max-width:1000px) {
+     .person .person_list{ display: grid;grid-template-columns: 1fr 1fr;}  
+       .person .person_list li:nth-child(even) {margin-top: 0;}
+}
+
+@media (max-width:760px) {
+      h2{font-size: 5rem;margin-bottom: 8rem;}
+       .btn_more a {width: 195px;font-size: 2rem;} 
+       .person h3 {font-size: 1.7rem; margin: 30px 0;}
+}
+
+@media (max-width:500px) {
+      h2{font-size: 4rem;margin-bottom: 7rem;}
+       .btn_more a {width: 140px;font-size: 1.6rem; padding: 8px 20px 10px 20px;} 
+       .person h3 {font-size: 2rem; margin: 60px 0 30px 0;}
+       .person p {font-size: 1.3rem; line-height: 1.5;}
+}
+
+.new h2{text-align: center;}
+.new .new_best .bg1{opacity: 0.5;}
+.new .new_best .bg1.swiper-slide-active {opacity: 1;} 
+.new .new_best .bg1 img {width: 100%;}
+.new .new_best .bg1 strong { display: block; font-size: 2rem;margin-top: 30px;}
+.new .new_best .bg1 span { display: block; font-size: 1.7rem; color: #caa593;margin-top: 10px; }
+
+@media (max-width:1350px) {
+       .new .new_best .bg1 strong {font-size: 1.8rem;margin-top: 20px;}
+       .new .new_best .bg1 span {font-size: 1.6rem; color: #caa593;margin-top: 10px; }
+}
+@media (max-width:700px) {
+       .new .new_best .bg1 strong {font-size: 1.7rem;margin-top: 20px;}
+       .new .new_best .bg1 span {font-size: 1.4rem; color: #caa593;margin-top: 10px; }
+}
+@media (max-width:386px) {
+       .new .new_best .bg1 strong {font-size: 1.5rem;margin-top: 20px;}
+       .new .new_best .bg1 span {font-size: 1.3rem; color: #caa593;margin-top: 10px; }
+}
+
+
+.follow .inner {position: relative; display: grid; grid-template-columns: 400px auto; padding: 0 50px;}
+.follow .follow_txt {position: sticky; height: 360px; top: 0;}
+.follow .follow_txt h2{ margin-bottom: 3rem;}
+.follow .follow_txt p{ color: rgba(0,0,0,0.5);}
+.follow .follow_con {display: grid;gap: 50px; grid-template-columns: 1fr 1fr 1fr;}
+.follow .follow_li:nth-child(odd){margin-top: 100px;}
+.follow .follow_li img {width: 100%;}
+.follow .follow_li .follow_sec dl{margin: 3rem 0 10rem 0; }
+.follow .follow_li .follow_sec dl dt {font-size: 1.8rem; margin-bottom: 20px;}
+.follow .follow_li .follow_sec dl dd {color: rgba(0,0,0,0.5); }
+.follow  .btn_more {text-align: center;}
+
+@media (max-width:1540px) {
+       .follow .inner {grid-template-columns: 100%;}
+       .follow .follow_txt {text-align: center;}
+       .follow .follow_txt {position: static;}
+}
+@media (max-width:1350px) {
+       .follow .follow_txt {height: auto; margin-bottom: 3rem;}
+       .follow .follow_con {grid-template-columns: 1fr 1fr;}
+       .follow .follow_li:nth-child(3){display: none;}
+}
+@media (max-width:1000px) {
+.follow .follow_con {grid-template-columns: 1fr;}
+.follow .follow_li:nth-child(2){display: none;}
+.follow .follow_li:nth-child(3){display: none;}
+.follow .follow_li:nth-child(odd){margin-top:0;}
+.follow .follow_li:nth-child(1){margin-top:35px;}
+}
+
+#footer{background: #000; color: #fff;line-height: 1.5;}
+#footer .inner {padding: 100px 20px;}
+#footer .footer_up {display: flex;justify-content: space-between; padding-bottom: 55px;}
+#footer .footer_up .service dt{font-size:2.5rem;}
+#footer .footer_up .service dd {color: rgba(255,255,255,0.5); }
+#footer .footer_up .call span {font-size: 2.5rem;}
+#footer .footer_down{padding-top: 55px; border-top: 1px solid rgba(255,255,255,0.2);}
+#footer .d1 {display: flex;gap: 25px; color: rgba(255,255,255,0.5);}
+#footer address {margin: 30px 0;color: rgba(255,255,255,0.5);}
+#footer .copy{color: rgba(255,255,255,0.5);}
+#footer .footer_down {font-size: 1.4rem;}
+#footer .footer_down address br {display: none;}
+#footer .footer_down address br:nth-child(3) {display: block;}
+#footer .footer_down address br:nth-child(6) {display: block; }
+
+
+
+@media (max-width:1000px) {
+       #footer .footer_up {flex-wrap: wrap;}
+       #footer  .sns {width: 100%; margin-top: 2.7rem;}
+}
+@media (max-width:650px) {
+       #footer .footer_up .service dt{font-size:2rem;}
+       #footer .footer_up .service dd{font-size: 1.4rem;}
+       #footer .footer_up .call{font-size: 1.3rem;}
+       #footer .footer_up .call span {font-size: 2rem;}
+}
+@media (max-width:550px) {
+       #footer .inner {padding: 50px 10px;}
+       #footer .footer_up .footer1, .service, .call{width: 100%; margin-top: 2.7rem;}
+       #footer .footer_up .footer1{ margin-top: 0;}
+       #footer .d1 {gap: 10px;}
+       #footer .footer_down {font-size: 1.2rem;}
+       #footer .footer_down address br {display: block;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
